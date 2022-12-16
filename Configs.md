@@ -25,7 +25,19 @@ NiftyNebula
 	nebulaRadius = 5400
 	parentName = Sun
 	densityMultiplier = 1
-	texture = GameData/NiftyNebulae/PluginData/crap_nebula.png
+	texture = MyNebulaConfigs/PluginData/crab_nebula.png
 	textureTileSize = 256
 }
 ```
+
+_(string)_ **name** : The internal name of your nebula, currently not used by anything but its a good thing to define.
+
+_(float)_ **nebulaRadius** : The size of your nebula, remember that this number is in parent body radii. e.g. when my parent body is the sun and my value is 5400, that would mean that my nebula is 5400 solar radii in radius.
+
+_(string)_ **parentName** : The exact internal name of the celestial body at the center of your nebula. This can also be a custom planet.
+
+_(float)_ **densityMultiplier** : A multiplier for your nebula's density. Lower the value to make your nebula fainter, raise to make your nebula thicker.
+
+_(string)_ **texture** : The file path to the texture for your nebula. Note: the root folder is GameData and the path should always end with a file extension. (only .png is currently supported)
+
+_(uint)_ **textureTileSize** : The dimensions in pixels of a single slice on the texture. Must be a 2^2n, for example it can only be 1,4,16,64 and 256
