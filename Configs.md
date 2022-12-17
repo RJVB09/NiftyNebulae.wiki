@@ -25,6 +25,7 @@ NiftyNebula
 	nebulaRadius = 5400
 	parentName = Sun
 	densityMultiplier = 1
+	shouldFadeWithSkybox = true
 	texture = MyNebulaConfigs/PluginData/crab_nebula.png
 	textureTileSize = 256
 }
@@ -37,6 +38,8 @@ _(float)_ **nebulaRadius** : The size of your nebula, remember that this number 
 _(string)_ **parentName** : The exact internal name of the celestial body at the center of your nebula. This can also be a custom planet.
 
 _(float)_ **densityMultiplier** : A multiplier for your nebula's density. Lower the value to make your nebula fainter, raise to make your nebula thicker.
+
+_(bool)_ **shouldFadeWithSkybox** : Whether the nebula should fade to darkness when entering an atmosphere, making it invisible in daytime. 
 
 _(string)_ **texture** : The file path to the texture for your nebula. Note: the root folder is GameData and the path should always end with a file extension. (only .png is currently supported)
 
