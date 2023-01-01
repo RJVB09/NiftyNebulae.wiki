@@ -17,7 +17,12 @@ The following image shows the texture of the nebula seen on the wiki homepage
 
 The transparent background has been replaced by a black background in the image above. The red green and blue channels are used for the color of the volume and the alpha channel is used for density. Note: An alpha of 1 means that a given voxel has the value specified as **densityMultiplier** in the config and 0 means it is transparent. 
 
+### Density and Lighting
 
+Density information can be specified in a texture via its alpha channel. (0 - 1)
+Lighting information is implicitly calculated, and should be baked into the texture as part of the RGB components.
+For example, a shadow in a gas cloud should have its RGB components reduced in its shadowed regions.
+Lighting is best computed programmatically, as such methods produce results with greatest fidelity.
 
 ### Resolution
 Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an n^3 resolution cube)
