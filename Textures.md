@@ -33,6 +33,9 @@ In the config, you may have to specify a tile size. This is simply the resolutio
 | 512  | 64  |
 | 4096  | 256  |
 
+![image](https://user-images.githubusercontent.com/56345030/210176964-095c55d7-89d3-41a8-a93a-1a1fea4a475f.png)
+![image](https://user-images.githubusercontent.com/56345030/210177044-604ae4d6-0162-4861-ab50-50d40952e338.png)
+
 ***
 
 
