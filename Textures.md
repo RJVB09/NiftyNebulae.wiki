@@ -67,7 +67,7 @@ Detail textures darken/lighten and or increase/decrease the opacity small local 
 The true color sampled is calculated via the formula:
 ![image](https://user-images.githubusercontent.com/56345030/210177360-26848654-578c-47ed-91dd-70f1ba102b91.png)
 
-where ![image](https://user-images.githubusercontent.com/56345030/210177366-811a9c46-1a55-4db1-b43c-c0ac494a766a.png) represents the hammard product (or component-wise product) of the 2 colour values.
+where ![image](https://user-images.githubusercontent.com/56345030/210177366-811a9c46-1a55-4db1-b43c-c0ac494a766a.png) represents the [hadamard](https://en.wikipedia.org/wiki/Hadamard_product_(matrices)) product (or component-wise product) of the 2 colour values.
 
 Below shows an example demonstration of the detail map process:
 
