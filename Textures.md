@@ -11,7 +11,7 @@ The following image shows the texture of the nebula seen on the wiki homepage
 
 [[ https://user-images.githubusercontent.com/49564898/210175190-da50631f-48d7-4d38-874a-e523804d7826.png | height = 400px ]]
 
-The transparent background has been replaced by a black background in the image above. The red green and blue channels are used for the color of the volume and the alpha channel is used for density. Note: An alpha of 1 means that a given voxel has the value specified as densityMultiplier in the config and 0 means it is transparent. 
+The transparent background has been replaced by a black background in the image above. The red green and blue channels are used for the color of the volume and the alpha channel is used for density. Note: An alpha of 1 means that a given voxel has the value specified as **densityMultiplier** in the config and 0 means it is transparent. 
 
 ### Resolution
 Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an n^3 resolution cube)
@@ -41,3 +41,4 @@ Now at last there is always the option of drawing the texture, i myself do not h
 ***
 
 ## Detail textures
+_Coming Soon_
