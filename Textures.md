@@ -68,3 +68,8 @@ The true color sampled is calculated via the formula:
 ![image](https://user-images.githubusercontent.com/56345030/210177360-26848654-578c-47ed-91dd-70f1ba102b91.png)
 
 where ![image](https://user-images.githubusercontent.com/56345030/210177366-811a9c46-1a55-4db1-b43c-c0ac494a766a.png) represents the hammard product (or component-wise product) of the 2 colour values.
+
+Below shows an example demonstration of the detail map process:
+
+![image](https://user-images.githubusercontent.com/56345030/210177421-e96c20e2-529d-4d7b-ba98-3ff9eb8d8db5.png) ![image](https://user-images.githubusercontent.com/56345030/210177459-a3379144-9961-4ebb-843c-4dacb9045f45.png) ![image](https://user-images.githubusercontent.com/56345030/210177512-f5f197d6-a22b-47a3-83a8-bd37cfc3e666.png) ![image](https://user-images.githubusercontent.com/56345030/210177544-c1b02b64-1394-4b79-8add-c2a4082470fd.png) ![image](https://user-images.githubusercontent.com/56345030/210177615-2dea8da2-bdd5-4d07-af01-3919ff501a4e.png)
+
