@@ -39,9 +39,9 @@ In the config, you may have to specify a tile size. This is simply the resolutio
 
 
 ## Making textures
-Making textures is a little different compared to others. The best way of doing it is procedurally, e.g. by code preferably shaders. The nebulae seen in pictures on this repository were made using a compute shader that writes to a texture including lighting calculations. 
+Due to the mapping shown above, making textures may not be as intuitive or easy as making 2D textures. Nearby positions in 3D space may not be mapped to nearby coordinates in the image. The most effective way of doing it is procedurally, e.g. by code and preferably shaders. The nebulae seen in pictures on this repository were made using a compute shader that writes to a texture including lighting calculations. 
 
-As the means stated above require a decent knowledge of shaders and programming, my freind is working on a more user freindly visual node editor for making these textures easily. [3D-Image-Editor](https://github.com/HyperFunOriginal/3D-Image-Editor/tree/a2.0)
+As the means stated above require a decent knowledge of shaders and programming, my friend is working on a more user friendly visual node editor for making these textures easily. [3D-Image-Editor](https://github.com/HyperFunOriginal/3D-Image-Editor/tree/a2.0)
 
 For people who have knowledge of unity and compute shaders; a unity project containing an example compute shader for generating textures and visualizing them can be found in the repository under [ NiftyNebulae/UnityEditor/Nebula Tool/](https://github.com/RJVB09/NiftyNebulae/tree/main/UnityEditor/Nebula%20Tool)
 
