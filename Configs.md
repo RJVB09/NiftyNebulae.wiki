@@ -4,13 +4,22 @@ Located in `GameData\NiftyNebulae\NiftyNebulaeGlobals.cfg` you can find the glob
 NiftyNebulaGlobals
 {
 	maxRaymarchSteps = 1000
+	fixedRaymarchSteps = 50
 	stepSize = 0.01
+	fixedStepMode = False
+	interpolationThreshold = 0
 }
 ```
 
 _(uint)_ **maxRaymarchSteps** : The maximum amount of steps the raymarcher is allowed to make before it terminates. Raise if you have decreased the step size and start seeing weird artifacts.
 
+_(uint)_ **fixedRaymarchSteps** : The amount of steps that should always be taken when using the fixed step shader.
+
 _(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula diameters. Should almost always be below 1. Raise for better performance but coarser looking nebulae. And vice versa, raise for nicer looking nebulae :)
+
+_(bool)_ **fixedStepMode** : Whether to use the fixed step size shader, this can be helpful for increasing performance at the cost of visuals, do take note that it gets laggy very quickly if you increase the **fixedRaymarchSteps**.
+
+_(float)_ **interpolationThreshold** : The shader uses its own way of 3D interpolation between voxels. This process requires 6 extra texture samples. By increasing this value, densities below it will not be interpolated at lower quality saving on performance.
 
 ***
 
@@ -43,4 +52,4 @@ _(bool)_ **shouldFadeWithSkybox** : Whether the nebula should fade to darkness w
 
 _(string)_ **texture** : The file path to the texture for your nebula. Note: the root folder is GameData and the path should always end with a file extension. (only .png is currently supported)
 
-_(uint)_ **textureTileSize** : The dimensions in pixels of a single slice on the texture. Must be of the form 2^2n. For example, it can be 1, 4, 16, 64 or 256 (and higher resolutions are not recommended as the required texture resolutions become computationally intractable)
+_(uint)_ **textureTileSize** : The dimensions in pixels of a single slice on the texture. Must be of the form 2^2n. For example, it can be 1, 4, 16, 64 or 256 (and higher resolutions are not recommended as the required texture resolutions become computationally intractable). More info can be found in [Textures](https://github.com/RJVB09/NiftyNebulae/wiki/Textures#resolution)
