@@ -43,4 +43,4 @@ _(bool)_ **shouldFadeWithSkybox** : Whether the nebula should fade to darkness w
 
 _(string)_ **texture** : The file path to the texture for your nebula. Note: the root folder is GameData and the path should always end with a file extension. (only .png is currently supported)
 
-_(uint)_ **textureTileSize** : The dimensions in pixels of a single slice on the texture. Must be a 2^2n, for example it can only be 1,4,16,64 and 256
+_(uint)_ **textureTileSize** : The dimensions in pixels of a single slice on the texture. Must be of the form 2^2n. For example, it can be 1, 4, 16, 64 or 256 (and higher resolutions are not recommended as the required texture resolutions become computationally intractable)
