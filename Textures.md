@@ -1,11 +1,15 @@
 ## How do Nifty Nebulae textures work?
-Since all nebulae in Nifty Nebulae are 3D, the textures must also be. However they are stored as 2D images and read in a specific way by the shader. This should be considered when making a texture.
+Since all nebulae in Nifty Nebulae are 3D, the textures will have to store such volumetric information. However they are stored as 2D images for ease of use in shaders. Hence NiftyNebulae maps image coordinates to locations in 3D in a particular way shown below. This should be considered when making a texture.
 
 This image shows the UV coordinates as a color XYZ -> RGB
 
 [[ https://user-images.githubusercontent.com/49564898/210169888-0ff3ffad-3761-46b8-b4ec-2da5c404a2a1.png | height = 400px ]]
 
 As you can see, the tiles get progressively more blue because the z axis increases. Meaning that each square you see is essentially a 2D slice of the 3D volume at a specific z coordinate. They are read column wise from left to right and within each column from the bottom to the top.
+
+Below shows a mapping of the Z coordinates:
+
+![image](https://user-images.githubusercontent.com/56345030/210176512-81a36c89-18e6-4330-bb37-bf196ad68a30.png)
 
 The following image shows the texture of the nebula seen on the wiki homepage
 
