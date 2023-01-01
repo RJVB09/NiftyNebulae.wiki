@@ -1,4 +1,4 @@
-Some juicy screenshots of sample nebulae:
+Some juicy screenshots of example nebulae:
 
 ![screenshot1743](https://user-images.githubusercontent.com/49564898/210175950-b987d2d5-71cc-4557-873b-e24c50b38908.png)
 ![screenshot1745](https://user-images.githubusercontent.com/49564898/210175952-7cd36070-e18c-4a37-b78b-cbd2a74e3a56.png)
