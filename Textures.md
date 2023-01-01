@@ -54,4 +54,9 @@ Now at last there is always the option of drawing the texture, i myself do not h
 
 
 ## Detail textures
-_Coming Soon_
+
+Due to resolution limitations of the main texture and due to potential redundancy in large resolutions (such as voids, the regions above accretion disks, etc.), detail textures can be an effective tool to supplement higher-frequency details and add crisp details.
+
+Detail textures must be of the same resolution types as regular 3D textures. In addition, they must be tileable so as to not create artifacts when they are repeated several times across the domain.
+
+High resolution detail maps can incur a large performance penalty and so, should be used sparingly.
