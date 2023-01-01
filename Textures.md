@@ -60,3 +60,11 @@ Due to resolution limitations of the main texture and due to potential redundanc
 Detail textures must be of the same resolution types as regular 3D textures. In addition, they must be tileable so as to not create artifacts when they are repeated several times across the domain.
 
 High resolution detail maps can incur a large performance penalty and so, should be used sparingly.
+
+### Functionality
+
+Detail textures darken/lighten and or increase/decrease the opacity small local areas.
+The true color sampled is calculated via the formula:
+![image](https://user-images.githubusercontent.com/56345030/210177360-26848654-578c-47ed-91dd-70f1ba102b91.png)
+
+where ![image](https://user-images.githubusercontent.com/56345030/210177366-811a9c46-1a55-4db1-b43c-c0ac494a766a.png) represents the hammard product (or component-wise product) of the 2 colour values.
