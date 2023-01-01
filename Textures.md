@@ -9,7 +9,7 @@ As you can see, the tiles get progressively more blue because the z axis increas
 
 Below shows a mapping of the Z coordinates:
 
-![image](https://user-images.githubusercontent.com/56345030/210176512-81a36c89-18e6-4330-bb37-bf196ad68a30.png)
+![image](https://user-images.githubusercontent.com/56345030/210176528-c04f46b9-e447-4a3e-b99e-731e6b77be14.png)
 
 The following image shows the texture of the nebula seen on the wiki homepage
 
