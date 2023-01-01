@@ -44,7 +44,7 @@ _(string)_ **name** : The internal name of your nebula, currently not used by an
 
 _(float)_ **nebulaRadius** : The size of your nebula in parent body radii. e.g. when my parent body is the sun and my value is 5400, that would mean that my nebula is 5400 solar radii in radius.
 
-_(string)_ **parentName** : The internal name of the celestial body at the center of your nebula. This can also be a custom planet.
+_(string)_ **parentName** : The internal name of the celestial body at the center of your nebula. This can also be a custom planet added by [Kopernicus](https://forum.kerbalspaceprogram.com/index.php?/topic/200143-112x-kopernicus-stable-branch-last-updated-december-29th-2022/).
 
 _(float)_ **densityMultiplier** : A multiplier for your nebula's density. Lower the value to make your nebula fainter, raise to make your nebula thicker.
 
