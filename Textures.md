@@ -7,6 +7,12 @@ This image shows the UV coordinates as a color XYZ -> RGB
 
 As you can see, the tiles get progressively more blue as the z axis increases. Meaning that each square you see is essentially a 2D slice of the 3D volume at a specific z coordinate. They are read column wise from left to right and within each column from the bottom to the top.
 
+The following image shows the texture of the nebula seen on the wiki homepage
+
+[[ https://user-images.githubusercontent.com/49564898/210175190-da50631f-48d7-4d38-874a-e523804d7826.png | height = 400px ]]
+
+The transparent background has been replaced by a black background in the image above. The red green and blue channels are used for the color of the volume and the alpha channel is used for density. Note: An alpha of 1 means that a given voxel has the value specified as densityMultiplier in the config and 0 means it is transparent. 
+
 ### Resolution
 Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an n^3 resolution cube)
 
@@ -24,7 +30,13 @@ In the config, you may have to specify a tile size. This is simply the resolutio
 ***
 
 ## Making textures
+Making textures is a little different compared to others. The best way of doing it is procedurally, e.g. by code preferably shaders. The nebulae seen in pictures on this repository were made using a compute shader that writes to a texture including lighting calculations. 
 
+As the means stated above require a decent knowledge of shaders and programming, my freind is working on a more user freindly visual node editor for making these textures easily. [3D-Image-Editor](https://github.com/HyperFunOriginal/3D-Image-Editor/tree/a2.0)
+
+For people who have knowledge of unity and compute shaders; a unity project containing an example compute shader for generating textures and visualizing them can be found in the repository under [ NiftyNebulae/UnityEditor/Nebula Tool/](https://github.com/RJVB09/NiftyNebulae/tree/main/UnityEditor/Nebula%20Tool)
+
+Now at last there is always the option of drawing the texture, i myself do not have experience with this. My best bet would be to use a 512x512 texture with 64 slices for less work. (If you choose to do this good luck i guess lol)
 
 ***
 
