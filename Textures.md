@@ -20,7 +20,8 @@ The transparent background has been replaced by a black background in the image 
 ### Resolution
 Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an n^3 resolution cube)
 
-This means that you may choose between the following resolutions for the 2d texture: 8,64,512,4096... 2^3n
+This means that you may choose between the following resolutions for the 2d texture: 8, 64, 512, 4096...   ![image](https://user-images.githubusercontent.com/56345030/210176707-dc712a57-32c3-4242-bde8-288270402837.png)
+
 
 In the config, you may have to specify a tile size. This is simply the resolution of a single tile in your image or the amount of tiles you have in your image. This follows 2^2n: 4,16,64,256... aka, the 3D texture resolution
 
