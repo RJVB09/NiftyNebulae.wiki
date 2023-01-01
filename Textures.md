@@ -5,7 +5,7 @@ This image shows the UV coordinates as a color XYZ -> RGB
 
 [[ https://user-images.githubusercontent.com/49564898/210169888-0ff3ffad-3761-46b8-b4ec-2da5c404a2a1.png | height = 400px ]]
 
-As you can see, the tiles get progressively more blue as the z axis increases. Meaning that each square you see is essentially a 2D slice of the 3D volume at a specific z coordinate. They are read column wise from left to right and within each column from the bottom to the top.
+As you can see, the tiles get progressively more blue because the z axis increases. Meaning that each square you see is essentially a 2D slice of the 3D volume at a specific z coordinate. They are read column wise from left to right and within each column from the bottom to the top.
 
 The following image shows the texture of the nebula seen on the wiki homepage
 
