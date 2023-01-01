@@ -17,6 +17,8 @@ The following image shows the texture of the nebula seen on the wiki homepage
 
 The transparent background has been replaced by a black background in the image above. The red green and blue channels are used for the color of the volume and the alpha channel is used for density. Note: An alpha of 1 means that a given voxel has the value specified as **densityMultiplier** in the config and 0 means it is transparent. 
 
+
+
 ### Resolution
 Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an n^3 resolution cube)
 
@@ -34,6 +36,8 @@ In the config, you may have to specify a tile size. This is simply the resolutio
 
 ***
 
+
+
 ## Making textures
 Making textures is a little different compared to others. The best way of doing it is procedurally, e.g. by code preferably shaders. The nebulae seen in pictures on this repository were made using a compute shader that writes to a texture including lighting calculations. 
 
@@ -44,6 +48,8 @@ For people who have knowledge of unity and compute shaders; a unity project cont
 Now at last there is always the option of drawing the texture, i myself do not have experience with this. My best bet would be to use a 512x512 texture with 64 slices for less work. (If you choose to do this good luck i guess lol)
 
 ***
+
+
 
 ## Detail textures
 _Coming Soon_
