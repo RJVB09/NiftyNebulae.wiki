@@ -25,11 +25,11 @@ For example, a shadow in a gas cloud should have its RGB components reduced in i
 Lighting is best computed programmatically, as such methods produce results with greatest fidelity.
 
 ### Resolution
-Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an n^3 resolution cube)
+Due to the square nature of these tiles and the way they are ordered the texture must always stay a square and have a fixed resolution. (This is to keep the amount of tiles the same as the resolution of a single tile so you can have an $n^3$ resolution cube)
 
-This means that you may choose between the following resolutions for the 2d texture: 8, 64, 512, 4096...   ![image](https://user-images.githubusercontent.com/56345030/210176707-dc712a57-32c3-4242-bde8-288270402837.png)
+This means that you may choose between the following resolutions for the 2d texture: 8, 64, 512, 4096... $2^{3n}$
 
-In the config, you may have to specify a tile size. This is simply the resolution of a single tile in your image or the amount of tiles you have in your image. This follows 2^2n: 4, 16, 64, 256... aka, the 3D texture resolution
+In the config, you may have to specify a tile size. This is simply the resolution of a single tile in your image or the amount of tiles you have in your image. This follows $2^{2n}$: 4, 16, 64, 256... aka, the 3D texture resolution
 
 | 2D resolution (px)  | 3D resolution (tile size) |
 | ------------- | ------------- |
@@ -70,9 +70,9 @@ High resolution detail maps can incur a large performance penalty and so, should
 
 Detail textures darken/lighten and or increase/decrease the opacity small local areas.
 The true color sampled is calculated via the formula:
-![image](https://user-images.githubusercontent.com/56345030/210177360-26848654-578c-47ed-91dd-70f1ba102b91.png)
+$Final_{rgba}=Main_{rgba}\bigotimes Detail_{rgba}\bigotimes2$
 
-where ![image](https://user-images.githubusercontent.com/56345030/210177366-811a9c46-1a55-4db1-b43c-c0ac494a766a.png) represents the [hadamard product](https://en.wikipedia.org/wiki/Hadamard_product_(matrices)) (or component-wise product) of the 2 colour values.
+where $\bigotimes$ represents the [hadamard product](https://en.wikipedia.org/wiki/Hadamard_product_(matrices)) (or component-wise product) of the 2 colour values.
 
 Below shows an example demonstration of the detail map process:
 
