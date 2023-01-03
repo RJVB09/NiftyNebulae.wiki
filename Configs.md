@@ -3,9 +3,9 @@ Located in `GameData\NiftyNebulae\NiftyNebulaeGlobals.cfg` you can find the glob
 ```
 NiftyNebulaGlobals
 {
-	maxRaymarchSteps = 1000
+	maxRaymarchSteps = 500
 	fixedRaymarchSteps = 50
-	stepSize = 0.01
+	stepSize = 0.02
 	fixedStepMode = False
 	interpolationThreshold = 0
 	mapLODLevel = 0
