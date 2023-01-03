@@ -70,9 +70,9 @@ High resolution detail maps can incur a large performance penalty and so, should
 
 Detail textures darken/lighten and or increase/decrease the opacity small local areas.
 The true color sampled is calculated via the formula:
-$Final_{rgba}=Main_{rgba}\bigotimes Detail_{rgba}\bigotimes2$
+$Final_{rgba}=Main_{rgba}\otimes Detail_{rgba}\otimes2$
 
-where $\bigotimes$ represents the [hadamard product](https://en.wikipedia.org/wiki/Hadamard_product_(matrices)) (or component-wise product) of the 2 colour values.
+where $\otimes$ represents the [hadamard product](https://en.wikipedia.org/wiki/Hadamard_product_(matrices)) (or component-wise product) of the 2 colour values.
 
 Below shows an example demonstration of the detail map process:
 
