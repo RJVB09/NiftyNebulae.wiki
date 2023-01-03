@@ -16,7 +16,7 @@ _(uint)_ **maxRaymarchSteps** : The maximum amount of steps the raymarcher is al
 
 _(uint)_ **fixedRaymarchSteps** : The amount of steps that should always be taken when using the fixed step shader.
 
-_(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula diameters. Should almost always be below 1. Raise for better performance but coarser looking nebulae. And vice versa, raise for nicer looking nebulae :)
+_(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula diameters. Should therefore almost always be below 1. Raise for better performance but coarser looking nebulae. And vice versa, raise for nicer looking nebulae :)
 
 _(bool)_ **fixedStepMode** : Whether to use the fixed step size shader, this can be helpful for increasing performance at the cost of visuals, do take note that it gets laggy very quickly if you increase the **fixedRaymarchSteps**.
 
