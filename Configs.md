@@ -8,6 +8,7 @@ NiftyNebulaGlobals
 	stepSize = 0.01
 	fixedStepMode = False
 	interpolationThreshold = 0
+	mapLODLevel = 0
 }
 ```
 
@@ -20,6 +21,8 @@ _(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula dia
 _(bool)_ **fixedStepMode** : Whether to use the fixed step size shader, this can be helpful for increasing performance at the cost of visuals, do take note that it gets laggy very quickly if you increase the **fixedRaymarchSteps**.
 
 _(float)_ **interpolationThreshold** : The shader uses its own way of 3D interpolation between voxels. This process requires 6 extra texture samples. By increasing this value, densities below it will not be interpolated at lower quality saving on performance.
+
+_(uint)_ **mapLODLevel** : Drastically lowers the quality of the nebula texture allowing for faster texture sampling. The higher the number the lower the quality of the nebula.
 
 ***
 
