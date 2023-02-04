@@ -4,9 +4,8 @@ Located in `GameData\NiftyNebulae\NiftyNebulaeGlobals.cfg` you can find the glob
 NiftyNebulaGlobals
 {
 	maxRaymarchSteps = 500
-	fixedRaymarchSteps = 50
 	stepSize = 0.02
-	fixedStepMode = False
+	downscaleFactor = 4
 	interpolationThreshold = 0
 	mapLODLevel = 0
 }
@@ -14,11 +13,9 @@ NiftyNebulaGlobals
 
 _(uint)_ **maxRaymarchSteps** : The maximum amount of steps the raymarcher is allowed to make before it terminates. Raise if you have decreased the step size and start seeing weird artifacts.
 
-_(uint)_ **fixedRaymarchSteps** : The amount of steps that should always be taken when using the fixed step shader.
-
 _(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula diameters. Should therefore almost always be below 1. Raise for better performance but coarser looking nebulae. And vice versa, raise for nicer looking nebulae :)
 
-_(bool)_ **fixedStepMode** : Whether to use the fixed step size shader, this can be helpful for increasing performance at the cost of visuals, do take note that it gets laggy very quickly if you increase the **fixedRaymarchSteps**.
+_(uint)_ **downscaleFactor** : Nebulae are rendered at a lower resolution to save performance, the lower resolution is the screenresolution divided by this number. Raise for better performance but poorer screen quality.
 
 _(float)_ **interpolationThreshold** : The shader uses its own way of 3D interpolation between voxels. This process requires 6 extra texture samples. By increasing this value, densities below it will be interpolated at lower quality saving on performance.
 
