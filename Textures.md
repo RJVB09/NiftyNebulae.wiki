@@ -52,7 +52,7 @@ As the means stated above require a decent knowledge of shaders and programming,
 
 For people who have worked with Unity and or compute shaders; a unity project containing an example compute shader for generating textures and visualizing them can be found in the repository under [ NiftyNebulae/UnityEditor/Nebula Tool/](https://github.com/RJVB09/NiftyNebulae/tree/main/UnityEditor/Nebula%20Tool)
 
-Now at last there is always the option of drawing the texture, i myself do not have experience with this. My best bet would be to use a 512x512 texture with 64 slices for less work. (If you choose to do this good luck i guess lol)
+Now at last there is always the option of drawing the texture,  I myself do not have experience with this. My best bet would be to use a 512x512 texture with 64 slices for less work. (If you choose to do this, good luck I guess)
 
 ***
 
