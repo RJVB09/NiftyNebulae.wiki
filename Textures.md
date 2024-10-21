@@ -1,5 +1,5 @@
 ## How do Nifty Nebulae textures work?
-Since all nebulae in Nifty Nebulae are 3D, the textures will have to store such volumetric information. However they are stored as 2D images for ease of use in shaders. Hence NiftyNebulae maps image coordinates to locations in 3D in a particular way shown below. This should be considered when making a texture.
+All nebulae in Nifty Nebulae are 3D, therefore textures have to store volumetric information. However they are stored as 2D images for ease of use in shaders. Hence NiftyNebulae maps image coordinates to locations in 3D in a particular way shown below. This should be considered when making a texture.
 
 This image shows the UV coordinates as a color XYZ -> RGB
 
