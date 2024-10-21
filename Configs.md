@@ -13,7 +13,7 @@ NiftyNebulaGlobals
 
 _(uint)_ **maxRaymarchSteps** : The maximum amount of steps the raymarcher is allowed to make before it terminates. Raise if you have decreased the step size and start seeing weird artifacts.
 
-_(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula diameters. Should therefore almost always be below 1. Raise for better performance but coarser looking nebulae. And vice versa, raise for nicer looking nebulae :)
+_(float)_ **stepSize** : Minimum step size for raymarcher in terms of nebula diameters. Should therefore almost always be below 1. Raise for better performance but coarser looking nebulae. And vice versa, lower for nicer looking nebulae :)
 
 _(uint)_ **downscaleFactor** : Nebulae are rendered at a lower resolution to save performance, the lower resolution is the screenresolution divided by this number. Raise for better performance but poorer screen quality.
 
